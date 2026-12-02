@@ -1,0 +1,88 @@
+@font-face {
+  font-family: BlackOpsOne;
+  src: url(../fonts/BlackOpsOne-Regular.ttf);
+}
+
+body {
+  background-image: image-set(url(../bilder/postal.jpg));
+  margin: 0px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.links a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-family:BlackOpsOne;
+}
+
+.links img{
+    width: 40px;
+    height: auto;
+
+}
+
+.links a:hover {
+    background-color: #2a0606;
+}
+
+nav {
+    margin: 0;
+    background-color: #3d0606;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    
+}
+
+#david {
+    display: block;
+    margin: auto;
+    width: 1200px;
+    height: 400px;
+}
+.text h1{
+    color: white;
+    font-family: BlackOpsOne;
+}
+.text p {
+    display: flex;
+    flex-wrap: nowrap;
+    color: white;
+    font-family: BlackOpsOne;
+}
+
+.text{
+    background-color:rgba(66, 12, 12, 0.812);
+    width: 1400px;
+    height: auto;
+    margin: 8px;
+    border-radius: 16px;
+    overflow: hidden;
+
+    display: grid;
+    place-self: center;
+}
+
+footer{
+    padding: 50px;
+    margin: 0;
+    background-color: #3d0606;
+    color: white;
+    word-wrap: break-word;
+}
+
+footer p{
+    color: white;
+    text-decoration: none;
+}
+

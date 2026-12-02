@@ -1,0 +1,94 @@
+@font-face {
+  font-family: BlackOpsOne;
+  src: url(../fonts/BlackOpsOne-Regular.ttf);
+}
+
+body{
+    background-color: #284b63;
+    margin: 0;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.links a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-family:BlackOpsOne;
+}
+.links img{
+    width: 40px;
+    height: auto;
+
+}
+.links a:hover {
+    background-color: #2a0606;
+}
+
+nav {
+    margin: 0;
+    background-color: #3d0606;
+}
+
+body {
+  background-image: image-set(url(../bilder/postal.jpg));
+}
+
+main {
+background-color: rgba(66, 12, 12, 0.812);
+    width: 1400px;
+    height: auto;
+    margin: 8px;
+    border-radius: 16px;
+    overflow: hidden;
+
+    display: grid;
+    place-self: center;
+
+
+}
+.overskrift{
+    color: white;
+    font-family: blackopsone;
+    display: flex;
+    justify-content: center;
+}
+.tekst{
+    color: white;
+    font-family: blackopsone;
+    display: flex;
+    justify-content: center;
+}
+
+.bilder{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    
+    gap: 20px;
+
+    place-items: center;
+}
+.bilder img{
+    width: 500px;
+    height: auto;
+}
+
+footer{
+    padding: 50px;
+    margin: 0;
+    background-color: #3d0606;
+    color: white;
+    word-wrap: break-word;
+}
+
+footer p{
+    color: white;
+    text-decoration: none;
+}
